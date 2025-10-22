@@ -1,0 +1,14 @@
+[
+  {
+    "descripcion": "Aprender Node.js",
+    "estado": "pendiente"
+  },
+  {
+    "descripcion": "Viajar a Japón",
+    "estado": "completa"
+  },
+  {
+    "descripcion": "entender lo que explica la profe Ali en clase",
+    "estado": "pendiente"
+  }
+]
